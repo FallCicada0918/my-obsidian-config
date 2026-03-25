@@ -1,0 +1,19 @@
+{
+  "pluginList": [
+    "zapthedingbat/drawio-obsidian",
+    "Bowen-0x00/obsidian-excalidraw-plugin-ymjr",
+    "tnichols217/obsidian-columns",
+    "Yaozhuwa/AttachFlow"
+  ],
+  "pluginSubListFrozenVersion": [],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "personalAccessToken": ""
+}

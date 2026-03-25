@@ -1,0 +1,15 @@
+{
+  "cssTheme": "Blue Topaz",
+  "textFontFamily": "Comic Sans MS,Candara",
+  "interfaceFontFamily": "Cascadia Mono",
+  "theme": "obsidian",
+  "accentColor": "#421e85",
+  "baseFontSize": 15,
+  "monospaceFontFamily": "Cascadia Code",
+  "enabledCssSnippets": [
+    "callouts-modify",
+    "columns"
+  ],
+  "showViewHeader": true,
+  "showRibbon": true
+}
